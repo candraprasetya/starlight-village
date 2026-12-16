@@ -1,0 +1,63 @@
+{
+  "StylizedGrass": {
+    "name": "StylizedGrass",
+    "framework_varying_schema": 2,
+    "domain": "surface",
+    "shading_model": "lit",
+    "blending": "opaque",
+    "culling": "none",
+    "uniform_block": "MaterialParams",
+    "attributes": [],
+    "vertex": {
+      "unskinned": "StylizedGrassUnskinnedVertex",
+      "skinned": "StylizedGrassSkinnedVertex",
+      "depth": "StylizedGrassUnskinnedDepthVertex"
+    },
+    "parameters": [
+      {
+        "name": "u_time",
+        "type": "float",
+        "default": 0.0
+      },
+      {
+        "name": "u_player_pos",
+        "type": "vec3",
+        "default": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "u_player_active",
+        "type": "float",
+        "default": 0.0
+      },
+      {
+        "name": "base_color_root",
+        "type": "vec3",
+        "default": [
+          0.055,
+          0.2,
+          0.045
+        ],
+        "hint": {
+          "kind": "source_color"
+        }
+      },
+      {
+        "name": "base_color_tip",
+        "type": "vec3",
+        "default": [
+          0.42,
+          0.68,
+          0.14
+        ],
+        "hint": {
+          "kind": "source_color"
+        }
+      }
+    ],
+    "samplers": []
+  }
+}

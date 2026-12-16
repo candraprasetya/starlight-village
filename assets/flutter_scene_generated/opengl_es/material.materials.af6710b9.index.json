@@ -1,0 +1,13 @@
+{
+  "schema": 2,
+  "package": "starlight_village",
+  "bundleName": "materials",
+  "shaderBundleFileName": "material.materials.af6710b9.shaderbundle",
+  "sidecarFileName": "material.materials.af6710b9.fmat.json",
+  "materials": {
+    "StylizedGrass": {
+      "entryName": "StylizedGrass",
+      "source": "assets/materials/grass.fmat"
+    }
+  }
+}

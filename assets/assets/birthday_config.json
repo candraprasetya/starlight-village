@@ -1,0 +1,211 @@
+{
+  "characters": {
+    "recipientName": "Nisa",
+    "senderName": "Rama",
+    "senderNickname": "Rama",
+    "age": ""
+  },
+  "media": {
+    "couplePhotoPath": "assets/custom/couple_photo.jpg",
+    "birthdayVideoPath": "assets/custom/birthday_video.mp4",
+    "photoTitle": "Kenangan Berdua",
+    "photoDateLabel": "Hari Spesial Kita",
+    "photoCaption": "Untung ketemu albumnya! Masih ingat momen ini kan? Selamat ulang tahun ya {recipient}, ayo masuk ke mobil, kejutan utamanya sudah nunggu!"
+  },
+  "phone": {
+    "senderStatus": "Online",
+    "incomingChat": "Pagi {recipient}! Hari ini cuaca cerah banget, ikut aku jalan sebentar yuk? Aku udah mau otw nih!",
+    "replyYesButton": "Ya, yuk jalan!",
+    "replyNoButton": "Ga mau",
+    "replyYesChat": "Boleh deh, bentar aku siap-siap dulu ya!",
+    "replyNoChat": "Ga mau ah, lagi pengen rebahan di rumah",
+    "followUpPrompt": "Beneran nih gak mau ikut?",
+    "followUpChat": "Yah jangan dong, hari ini kan hari spesial... eh maksudnya aku udah beliin matcha latte favoritmu lho. Ikut yaa?",
+    "defaultPrompt": "Balas chat untuk {recipient}:",
+    "contacts": [
+      {
+        "name": "Mama",
+        "preview": "Selamat ulang tahun ya {recipient} sayang",
+        "time": "08:15",
+        "colorHex": "0xFFE47E6D"
+      },
+      {
+        "name": "Papa",
+        "preview": "Jangan lupa bawa bekal buah dari halaman ya",
+        "time": "07:52",
+        "colorHex": "0xFF6B8E6E"
+      },
+      {
+        "name": "Kak Hana",
+        "preview": "Nanti titip oleh-oleh jeruk mikan dong",
+        "time": "Kemarin",
+        "colorHex": "0xFF9C72B8"
+      },
+      {
+        "name": "Dina",
+        "preview": "{recipient}, jadi jalan pagi sama {sender}?",
+        "time": "Kemarin",
+        "colorHex": "0xFFD89A4B"
+      },
+      {
+        "name": "Grup Keluarga",
+        "preview": "Mama: Pagi semua, sarapan dulu yuk",
+        "time": "Kemarin",
+        "colorHex": "0xFF4F8A8B"
+      },
+      {
+        "name": "Budi Bengkel",
+        "preview": "Servis mobil putihnya sudah beres kak",
+        "time": "Selasa",
+        "colorHex": "0xFF6E7582"
+      }
+    ]
+  },
+  "narration": {
+    "shot1_house": "Pagi yang tenang di rumah {recipient}. Hari ini hari spesialnya, tapi {recipient} belum tahu kejutan apa yang sudah disiapkan di luar.",
+    "shot2_sofa": "Di ruang tengah, {recipient} masih santai di sofa sambil scroll TikTok, belum sadar hari ini ulang tahunnya.",
+    "shot2_notif": "Ada pesan masuk dari {sender} di HP.",
+    "shot3_car": "{sender} meluncur ke rumah {recipient} sambil membawa kejutan kecil di bagasi.",
+    "shot4_ready": "Waduh, {sender} sudah di jalan! Cepat siap-siap dulu...",
+    "shot4_keys": "Kunci, tas... eh, tadi album foto kenangan ditaruh di mana ya?",
+    "shot4_found": "Oh iya! Kayaknya di halaman depan. Sekalian petik buah buat bekal di mobil!",
+    "shot5_arrive": "{sender} sudah sampai di depan pagar dan membunyikan klakson.",
+    "quest_reply_title": "Balas chat dari {sender}",
+    "quest_reply_desc": "Buka HP dan balas ajakan jalan dari {sender}.",
+    "quest_album_title": "Ambil Album Foto Kenangan",
+    "quest_album_desc": "Cari album foto di halaman depan rumah sebelum berangkat.",
+    "quest_fruit_title": "Petik Buah Bekal (Opsional)",
+    "quest_fruit_desc": "Petik buah segar di halaman untuk bekal di mobil.",
+    "quest_neighbors_title": "Sapa Semua Tetangga",
+    "quest_neighbors_desc": "Sapa Nenek Hana, Pak Budi, dan Kiko di sekitar trotoar depan.",
+    "quest_pamit_title": "Pamit ke Ayah & Ibu",
+    "quest_pamit_desc": "Pamitan ke Ayah yang sedang berkebun dan Ibu yang sedang menyapu.",
+    "quest_car_title": "Masuk ke Mobil {sender}",
+    "quest_car_desc": "Temui {sender} di depan pagar untuk mulai kejutan ulang tahun.",
+    "banner_need_album": "Ambil Album Foto di halaman depan, lalu temui {sender} di mobil.",
+    "banner_ready_car": "Album kenangan sudah dibawa! Sekarang masuk ke mobil {sender} di depan.",
+    "banner_free_roam": "Mode Bebas: Jelajahi Halaman {recipient}",
+    "ending_title": "Selamat Ulang Tahun, {recipient}!",
+    "ending_message": "Semoga hari ini penuh senyum dan cerita seru bareng {sender}. Terima kasih sudah menjadi bagian terbaik di setiap perjalanan!"
+  },
+  "npcs": {
+    "nenek_hana": {
+      "name": "Nenek Hana",
+      "role": "Tetangga Sebelah",
+      "emoji": "👵",
+      "accentHex": "0xFFB97AA1",
+      "greetingLines": [
+        "Eh, {recipient}! Pagi-pagi sudah rapi sekali mau pergi ke mana, Nak?",
+        "Selamat ulang tahun ya, {recipient}! Nenek ingat dulu kamu masih kecil suka main di depan pagar. Semoga panjang umur dan selalu sehat ya."
+      ],
+      "choiceYes": "Makasih banyak, Nenek Hana!",
+      "choiceAlt": "Hehe, mau jalan bareng {sender} nih Nek!",
+      "replyYes": "Sama-sama, Nak. Hati-hati di jalan ya, nanti pulangnya cerita ke Nenek.",
+      "replyAlt": "Wah, titip salam buat {sender} ya! Jangan lupa bawa bekal buah dari halaman."
+    },
+    "pak_budi": {
+      "name": "Pak Budi",
+      "role": "Tetangga Pelari",
+      "emoji": "🏃",
+      "accentHex": "0xFF4F8A8B",
+      "greetingLines": [
+        "Wah, pagi {recipient}! Pas banget ketemu waktu lagi lari pagi nih.",
+        "Selamat ulang tahun ya! Semoga tahun ini makin banyak rezeki, makin kuat, dan semua rencana baikmu dilancarkan."
+      ],
+      "choiceYes": "Terima kasih doanya, Pak Budi!",
+      "choiceAlt": "Semangat lari paginya, Pak!",
+      "replyYes": "Sip! Nikmati hari spesialmu hari ini ya, {recipient}.",
+      "replyAlt": "Siap! Oh iya, mobil {sender} sudah nunggu di depan tuh, berangkat gih!"
+    },
+    "kiko": {
+      "name": "Kiko",
+      "role": "Adik Tetangga",
+      "emoji": "🧒",
+      "accentHex": "0xFFD89A4B",
+      "greetingLines": [
+        "Kak {recipient}! Kak {recipient}! Selamat ulang tahun yaa!",
+        "Tadi aku lihat Kak {sender} bawa sesuatu di mobilnya. Katanya rahasia buat Kak {recipient}!"
+      ],
+      "choiceYes": "Makasih Kiko! Jangan bocorin ya!",
+      "choiceAlt": "Wah, Kiko dapat kue juga nanti!",
+      "replyYes": "Siap kak, mulut Kiko dikunci rapat! Selamat jalan-jalan!",
+      "replyAlt": "Asyiiik! Kiko tunggu oleh-olehnya di rumah ya, Kak {recipient}!"
+    },
+    "ayah": {
+      "name": "Ayah",
+      "role": "Menanam & Merawat Pohon",
+      "emoji": "🌱",
+      "accentHex": "0xFF5E8C4E",
+      "greetingLines": [
+        "Lho, {recipient} sudah siap berangkat? Ayah lagi merapikan bibit pohon jeruk ini biar nanti buahnya manis.",
+        "Selamat ulang tahun ya, Nak. Jaga diri baik-baik dan nikmati harimu bareng {sender}. Kalau ada apa-apa kabari Ayah."
+      ],
+      "choiceYes": "Pamit berangkat ya, Yah!",
+      "choiceAlt": "Ayah semangat berkebunnya!",
+      "replyYes": "Iya Nak, hati-hati di jalan. Pulang jangan kemalaman ya.",
+      "replyAlt": "Pasti dong! Nanti pulang kita panen bareng di halaman."
+    },
+    "ibu": {
+      "name": "Ibu",
+      "role": "Menyapu Halaman",
+      "emoji": "🧹",
+      "accentHex": "0xFFE47E6D",
+      "greetingLines": [
+        "Sebentar ya Nak, Ibu lagi menyapu daun sakura yang jatuh di teras biar halaman tetap bersih.",
+        "Selamat ulang tahun ya, {recipient} sayang. Semoga kamu selalu bahagia dan dikelilingi orang-orang baik. Ibu doakan yang terbaik buatmu."
+      ],
+      "choiceYes": "Makasih Ibu, aku pamit dulu ya!",
+      "choiceAlt": "Nanti aku bantu beresin lagi, Bu!",
+      "replyYes": "Iya sayang, salim dulu. Bersenang-senanglah hari ini sama {sender}!",
+      "replyAlt": "Tidak usah repot, hari ini hari spesialmu. Sana berangkat, {sender} sudah menunggu."
+    }
+  },
+  "dialogueGraph": {
+    "start": "chat_invite",
+    "vars": {
+      "accepted_invite": false,
+      "declined_once": false,
+      "found_album": false,
+      "fruits_count": 0
+    },
+    "nodes": {
+      "chat_invite": {
+        "speaker": "{sender}",
+        "lineId": "incomingChat",
+        "choices": [
+          {
+            "textId": "replyYesButton",
+            "to": "chat_accepted",
+            "set": {
+              "accepted_invite": true
+            }
+          },
+          {
+            "textId": "replyNoButton",
+            "to": "chat_followup",
+            "if": "declined_once == false",
+            "set": {
+              "declined_once": true
+            }
+          }
+        ]
+      },
+      "chat_followup": {
+        "speaker": "{sender}",
+        "lineId": "followUpChat",
+        "choices": [
+          {
+            "textId": "replyYesButton",
+            "to": "chat_accepted",
+            "set": {
+              "accepted_invite": true
+            }
+          }
+        ]
+      },
+      "chat_accepted": {
+        "end": true
+      }
+    }
+  }
+}

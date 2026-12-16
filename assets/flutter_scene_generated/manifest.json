@@ -1,0 +1,153 @@
+{
+  "schema": 3,
+  "package": "starlight_village",
+  "entries": [
+    {
+      "family": "scene",
+      "id": "assets/models/angin_sakura",
+      "file": "scene.angin_sakura.703040b0.fsceneb",
+      "stamp": "f6747daafb5769cc",
+      "source": "assets/models/angin_sakura.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/awan_jepang",
+      "file": "scene.awan_jepang.cef78dbc.fsceneb",
+      "stamp": "63c707c066d9b678",
+      "source": "assets/models/awan_jepang.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/jalan_trotoar",
+      "file": "scene.jalan_trotoar.c2520201.fsceneb",
+      "stamp": "3c50de38e04625ca",
+      "source": "assets/models/jalan_trotoar.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/karakter_chibi",
+      "file": "scene.karakter_chibi.66034141.fsceneb",
+      "stamp": "3be2b04ee4ff1f43",
+      "source": "assets/models/karakter_chibi.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/keluarga_ayah_ibu",
+      "file": "scene.keluarga_ayah_ibu.3a779ef7.fsceneb",
+      "stamp": "262374697502e245",
+      "source": "assets/models/keluarga_ayah_ibu.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/lowpoly_vehicles",
+      "file": "scene.lowpoly_vehicles.c5d53d46.fsceneb",
+      "stamp": "1fcfe225587e8d0b",
+      "source": "assets/models/lowpoly_vehicles.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/mazda_rx7_stylised",
+      "file": "scene.mazda_rx7_stylised.c1409c1f.fsceneb",
+      "stamp": "90de1cae21c79420",
+      "source": "assets/models/mazda_rx7_stylised.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/mobil_retro",
+      "file": "scene.mobil_retro.059fec2c.fsceneb",
+      "stamp": "1c1eea4f542fb6b3",
+      "source": "assets/models/mobil_retro.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/pagar",
+      "file": "scene.pagar.b78cb39b.fsceneb",
+      "stamp": "05b97b246f5fd82d",
+      "source": "assets/models/pagar.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/pedesaan_jepang",
+      "file": "scene.pedesaan_jepang.3efb9cca.fsceneb",
+      "stamp": "86c0ce2b53950cb4",
+      "source": "assets/models/pedesaan_jepang.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/rumah",
+      "file": "scene.rumah.839a6fd7.fsceneb",
+      "stamp": "a24b79d689dbc019",
+      "source": "assets/models/rumah.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/tetangga_starlight_village",
+      "file": "scene.tetangga_starlight_village.95502465.fsceneb",
+      "stamp": "82148023221b310a",
+      "source": "assets/models/tetangga_starlight_village.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/tiang_listrik",
+      "file": "scene.tiang_listrik.7661ae43.fsceneb",
+      "stamp": "c288532a4a990b5e",
+      "source": "assets/models/tiang_listrik.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/tumbuhan",
+      "file": "scene.tumbuhan.eda261c6.fsceneb",
+      "stamp": "b7b785310c091a0d",
+      "source": "assets/models/tumbuhan.glb"
+    },
+    {
+      "family": "scene",
+      "id": "assets/models/warga_desa",
+      "file": "scene.warga_desa.3cb8d5dc.fsceneb",
+      "stamp": "728d806c32bb4277",
+      "source": "assets/models/warga_desa.glb"
+    },
+    {
+      "family": "material",
+      "id": "materials",
+      "file": "metal_desktop/material.materials.cb068bcd.index.json",
+      "stamp": "4a4015354da02286",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "material",
+      "id": "materials",
+      "file": "opengl_es/material.materials.af6710b9.index.json",
+      "stamp": "855d9228acb4d89b",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "materials#shaderbundle",
+      "file": "metal_desktop/material.materials.cb068bcd.shaderbundle",
+      "stamp": "4a4015354da02286",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "material",
+      "id": "materials#shaderbundle",
+      "file": "opengl_es/material.materials.af6710b9.shaderbundle",
+      "stamp": "855d9228acb4d89b",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "materials#sidecar",
+      "file": "metal_desktop/material.materials.cb068bcd.fmat.json",
+      "stamp": "4a4015354da02286",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "material",
+      "id": "materials#sidecar",
+      "file": "opengl_es/material.materials.af6710b9.fmat.json",
+      "stamp": "855d9228acb4d89b",
+      "target": "openglEs"
+    }
+  ]
+}
