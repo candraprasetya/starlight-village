@@ -110,8 +110,8 @@
     {
       "family": "material",
       "id": "materials",
-      "file": "metal_desktop/material.materials.cb068bcd.index.json",
-      "stamp": "4a4015354da02286",
+      "file": "metal_desktop/material.materials.c9273444.index.json",
+      "stamp": "a1cb277bd38bdfc1",
       "target": "metalDesktop"
     },
     {
@@ -124,8 +124,8 @@
     {
       "family": "material",
       "id": "materials#shaderbundle",
-      "file": "metal_desktop/material.materials.cb068bcd.shaderbundle",
-      "stamp": "4a4015354da02286",
+      "file": "metal_desktop/material.materials.c9273444.shaderbundle",
+      "stamp": "a1cb277bd38bdfc1",
       "target": "metalDesktop"
     },
     {
@@ -138,8 +138,8 @@
     {
       "family": "material",
       "id": "materials#sidecar",
-      "file": "metal_desktop/material.materials.cb068bcd.fmat.json",
-      "stamp": "4a4015354da02286",
+      "file": "metal_desktop/material.materials.c9273444.fmat.json",
+      "stamp": "a1cb277bd38bdfc1",
       "target": "metalDesktop"
     },
     {

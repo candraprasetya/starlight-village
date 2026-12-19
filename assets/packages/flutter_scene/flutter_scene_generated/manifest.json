@@ -5,8 +5,8 @@
     {
       "family": "material",
       "id": "physical",
-      "file": "metal_desktop/material.physical.83baa4ed.index.json",
-      "stamp": "eb931dd31e055dfe",
+      "file": "metal_desktop/material.physical.0a22dd76.index.json",
+      "stamp": "d493153d2b50830d",
       "target": "metalDesktop"
     },
     {
@@ -19,8 +19,8 @@
     {
       "family": "material",
       "id": "physical#shaderbundle",
-      "file": "metal_desktop/material.physical.83baa4ed.shaderbundle",
-      "stamp": "eb931dd31e055dfe",
+      "file": "metal_desktop/material.physical.0a22dd76.shaderbundle",
+      "stamp": "d493153d2b50830d",
       "target": "metalDesktop"
     },
     {
@@ -33,8 +33,8 @@
     {
       "family": "material",
       "id": "physical#sidecar",
-      "file": "metal_desktop/material.physical.83baa4ed.fmat.json",
-      "stamp": "eb931dd31e055dfe",
+      "file": "metal_desktop/material.physical.0a22dd76.fmat.json",
+      "stamp": "d493153d2b50830d",
       "target": "metalDesktop"
     },
     {
@@ -47,8 +47,8 @@
     {
       "family": "shaderBundle",
       "id": "base",
-      "file": "metal_desktop/shaderbundle.base.05438624.shaderbundle",
-      "stamp": "eedd3f43bddacebf",
+      "file": "metal_desktop/shaderbundle.base.0383f93d.shaderbundle",
+      "stamp": "858828d317d2107c",
       "target": "metalDesktop"
     },
     {
